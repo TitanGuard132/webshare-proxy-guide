@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python Requests, Playwright, Selenium &amp; Scrapy Rotating Proxy Setup (2026 Copy-Paste Code)</title>
+<meta name="description" content="Production-ready Python requests, Playwright, Scrapy, and n8n rotating proxy templates powered by Webshare's 10 free proxies (no credit card required).">
+<link rel="canonical" href="https://titanguard132.github.io/webshare-proxy-guide/python-playwright-scrapy-proxy-rotation.html">
+<meta property="og:image" content="https://titanguard132.github.io/pins/pin-webshare-python-playwright.png">
+<style>:root{--bg:#0b1120;--card:#111827;--border:#1f2937;--text:#f3f4f6;--muted:#9ca3af;--accent:#10b981;--sky:#38bdf8;--amber:#fbbf24;--red:#f87171}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.68;padding-bottom:92px}
+.topbar{background:#090d16;border-bottom:1px solid var(--border);padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-size:13px}
+.topbar a{color:#cbd5e1;text-decoration:none;padding:5px 11px;border-radius:999px;border:1px solid #1e293b}
+.topbar a:hover{border-color:var(--accent);color:#fff}
+.wrap{max-width:960px;margin:0 auto;padding:28px 18px}
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(16,185,129,.15);color:#34d399;font-weight:700;font-size:12px;letter-spacing:.35px}
+h1{font-size:clamp(25px,4vw,38px);line-height:1.2;margin:14px 0 12px}
+h2{font-size:22px;margin:28px 0 10px;color:#fff}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin:16px 0}
+.btn{display:inline-block;background:var(--accent);color:#042f2e;font-weight:800;padding:12px 20px;border-radius:10px;text-decoration:none;border:none;cursor:pointer;font-size:15px}
+.btn-sky{background:var(--sky);color:#082f49}
+.btn-ghost{background:transparent;color:#e5e7eb;border:1px solid #374151}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--border);padding:10px;text-align:left}
+th{background:#0f172a}
+pre{background:#020617;border:1px solid #1e293b;border-radius:12px;padding:14px;overflow-x:auto;font-size:13px;color:#e2e8f0}
+code{font-family:Consolas,ui-monospace,monospace}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(9,13,22,.96);border-top:1px solid var(--border);padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;z-index:50}
+.muted{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.calc-row{margin:12px 0}
+.calc-row label{display:flex;justify-content:space-between;font-weight:700;font-size:14px;margin-bottom:5px}
+input[type=range]{width:100%;accent-color:#10b981}
+.highlight{border:2px solid #10b981 !important;background:rgba(16,185,129,.1) !important}</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Webshare Proxy Hub">
+  <a href="https://titanguard132.github.io/webshare-proxy-guide/">Webshare Hub &amp; Calculator</a>
+  <a href="https://titanguard132.github.io/webshare-proxy-guide/free-10-proxies-no-credit-card.html">10 Free Proxies (No Card)</a>
+  <a href="https://titanguard132.github.io/webshare-proxy-guide/webshare-vs-brightdata-oxylabs-decodo.html">vs Bright Data &amp; Oxylabs</a>
+  <a href="https://titanguard132.github.io/webshare-proxy-guide/python-playwright-scrapy-proxy-rotation.html">Python / Playwright / Scrapy</a>
+  <a href="https://titanguard132.github.io/webshare-proxy-guide/static-residential-isp-chrome-extension-guide.html">Static ISP &amp; Chrome Ext</a>
+  <a href="https://github.com/TitanGuard132/free-proxy-rotator-python-playwright">GitHub Starter Kit</a>
+  <a href="https://titanguard132.github.io/webshare-proxy-guide/fa.html">راهنمای فارسی</a>
+</nav>
+<main class="wrap">
+  <span class="badge">COPY-PASTE 2026 TEMPLATES &bull; PYTHON &bull; PLAYWRIGHT &bull; SCRAPY &bull; N8N</span>
+  <h1>Zero-Ban Proxy Rotation for Python, Playwright, Scrapy &amp; n8n (Runs Free Today)</h1>
+  <section id="winwin-webshare-v1" aria-label="Transparent Win-Win Comparison" style="max-width:940px;margin:18px auto;padding:18px;border-radius:16px;background:linear-gradient(135deg,#042f2e,#0b1120);border:1px solid #134e4a;color:#f3f4f6;box-shadow:0 8px 24px rgba(0,0,0,.35)">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px">
+    <strong style="font-size:16px;color:#34d399">Why Start Through This Verified Developer Link? (1-Glance Transparent Win-Win)</strong>
+    <span style="font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(16,185,129,.16);color:#6ee7b7;border:1px solid rgba(16,185,129,.45);font-weight:700">$0 Extra Cost &bull; 10 Free Proxies Forever &bull; No Card Required</span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">
+    <div style="background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.45);border-radius:12px;padding:13px 15px">
+      <div style="font-weight:800;color:#fca5a5;margin-bottom:6px;font-size:14px">&#10060; Signing Up Cold (Typing webshare.io directly)</div>
+      <div style="font-size:13px;color:#e5e7eb;line-height:1.65">&bull; Exact same pricing &mdash; zero extra savings for you.<br>&bull; Zero support for keeping our open-source Python, Playwright, Scrapy &amp; n8n proxy kits maintained.</div>
+    </div>
+    <div style="background:rgba(16,185,129,.12);border:2px solid #10b981;border-radius:12px;padding:13px 15px">
+      <div style="font-weight:800;color:#6ee7b7;margin-bottom:6px;font-size:14px">&#9989; Via Verified Developer Link (Zero Risk, Zero Extra Cost)</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0;font-size:12px;font-weight:700">
+        <span style="background:#022c22;color:#a7f3d0;padding:4px 8px;border-radius:8px;border:1px solid #10b981">1. Open Verified Link</span>
+        <span style="color:#34d399">&#8594;</span>
+        <span style="background:#022c22;color:#a7f3d0;padding:4px 8px;border-radius:8px;border:1px solid #10b981">2. Get 10 Free Proxies</span>
+        <span style="color:#34d399">&#8594;</span>
+        <span style="background:#022c22;color:#a7f3d0;padding:4px 8px;border-radius:8px;border:1px solid #10b981">3. Scale From $2.99/mo</span>
+      </div>
+      <div style="font-size:13px;color:#ecfdf5;line-height:1.65;margin-bottom:10px">&bull; <strong>YOU unlock 10 FREE high-speed proxies + 1 GB/mo</strong> with <strong>zero credit card required</strong> (plus 30% off annual plans when you scale).<br>&bull; <strong>Webshare credits our open-source project</strong> at $0 extra cost to you. *(Tip: pause ad-blockers during signup for smooth activation.)*</div>
+      <a href="https://www.webshare.io/?referral_code=dwphcnxprp56" target="_blank" rel="noopener" style="display:inline-block;background:#10b981;color:#022c22;font-weight:800;padding:10px 16px;border-radius:9px;text-decoration:none;font-size:14px">Claim 10 FREE Proxies Now (Zero Credit Card)</a>
+    </div>
+  </div>
+</section>
+  <h2>1. Python <code>requests</code> Rotating Backbone (3 Lines)</h2>
+  <pre><code>import requests
+proxies = {"http": "http://USER:PASS@p.webshare.io:80", "https": "http://USER:PASS@p.webshare.io:80"}
+print(requests.get("https://ipv4.webshare.io/", proxies=proxies, timeout=15).text)</code></pre>
+  <h2>2. Playwright Chromium With Authenticated Proxy</h2>
+  <pre><code>from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b = p.chromium.launch(proxy={"server": "http://p.webshare.io:80", "username": "USER", "password": "PASS"})
+    page = b.new_page()
+    page.goto("https://ipv4.webshare.io/")
+    print(page.inner_text("body"))</code></pre>
+  <div class="card">
+    <h2 style="margin-top:0">Get All 4 Full Working Files on GitHub</h2>
+    <p>Clone our open-source starter kit with REST API v2 auto-refresh, retry logic, Scrapy middleware, and n8n JSON workflow — then plug in your 10 free Webshare proxies in 60 seconds:</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <a class="btn" href="https://www.webshare.io/?referral_code=dwphcnxprp56" target="_blank" rel="noopener">1. Get 10 Free Webshare Proxies</a>
+      <a class="btn btn-sky" href="https://github.com/TitanGuard132/free-proxy-rotator-python-playwright" target="_blank" rel="noopener">2. Open GitHub Starter Kit</a>
+    </div>
+  </div>
+</main>
+<div class="sticky">
+  <span>Need Working Proxy Credentials for Your Script?</span>
+  <a class="btn" href="https://www.webshare.io/?referral_code=dwphcnxprp56" target="_blank" rel="noopener">Grab 10 Free Proxies (No Card)</a>
+</div>
+</body>
+</html>

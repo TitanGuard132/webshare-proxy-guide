@@ -1,0 +1,4 @@
+# Webshare Proxies Developer Guide (Verified Dec 21, 2026)
+- Free Tier Link (10 Free Proxies + 1 GB/mo, No Credit Card): https://www.webshare.io/?referral_code=dwphcnxprp56
+- Interactive Savings Calculator: https://titanguard132.github.io/webshare-proxy-guide/
+- Python/Playwright/Scrapy/n8n Kit: https://github.com/TitanGuard132/free-proxy-rotator-python-playwright
