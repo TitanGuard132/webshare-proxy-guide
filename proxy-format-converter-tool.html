@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline'; img-src 'self' https: data:; connect-src 'none';">
+<title>Free Bulk Proxy Format Converter (2026): ip:port:user:pass to HTTP, SOCKS5, Playwright JSON, Python, cURL &amp; Scrapy</title>
+<meta name="description" content="100% client-side bulk proxy format converter with zero network requests. Instantly convert ip:port:user:pass, user:pass@ip:port, HTTP or SOCKS5 lists into HTTP URLs, SOCKS5 URLs, Playwright JSON, Python requests/HTTPX, cURL, Scrapy/Crawl4AI, and .env variables with safe URL encoding.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://titanguard132.github.io/webshare-proxy-guide/proxy-format-converter-tool.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://titanguard132.github.io/webshare-proxy-guide/proxy-format-converter-tool.html">
+<meta property="og:title" content="Free Bulk Proxy Format Converter: ip:port:user:pass to HTTP, SOCKS5, Playwright JSON, Python, cURL &amp; Scrapy">
+<meta property="og:description" content="100% local browser processing with zero network requests. Convert bulk proxy lists cleanly with automatic URL encoding for special characters.">
+<meta property="og:image" content="https://titanguard132.github.io/webshare-proxy-guide/og-webshare.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Bulk Proxy Format Converter (HTTP, SOCKS5, Playwright JSON, Python, cURL, Scrapy & .env)",
+  "url": "https://titanguard132.github.io/webshare-proxy-guide/proxy-format-converter-tool.html",
+  "description": "100% client-side bulk proxy format converter that converts ip:port:user:pass, user:pass@ip:port, HTTP, and SOCKS5 proxy exports into HTTP URLs, SOCKS5 URLs, Playwright JSON, Python requests/HTTPX lists, cURL test commands, Scrapy/Crawl4AI lists, and .env variables with zero network requests.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript. Works offline with zero server requests.",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "100% local browser processing enforced by CSP connect-src none",
+    "Parses ip:port:user:pass, user:pass@ip:port, http://, socks5://, and ip:port",
+    "Automatic URL percent-encoding for special characters in usernames and passwords",
+    "7 instant developer outputs: HTTP URLs, SOCKS5 URLs, Playwright JSON, Python requests/HTTPX, cURL, Scrapy/Crawl4AI, and .env",
+    "One-click copy to clipboard and .txt / .json file download"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0b1120;
+  --surface:#111827;
+  --surface-2:#0f172a;
+  --code-bg:#020617;
+  --border:#1f2937;
+  --border-hi:#334155;
+  --text:#f3f4f6;
+  --muted:#9ca3af;
+  --accent:#10b981;
+  --accent-hi:#34d399;
+  --sky:#38bdf8;
+  --violet:#a78bfa;
+  --amber:#fbbf24;
+  --red:#f87171;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,sans-serif;background:radial-gradient(circle at top right,#062825 0%,var(--bg) 52%);color:var(--text);line-height:1.6;padding-bottom:84px}
+a{color:var(--sky)}
+.topbar{background:#090d16;border-bottom:1px solid var(--border);padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-size:13px}
+.topbar a{color:#cbd5e1;text-decoration:none;padding:5px 11px;border-radius:999px;border:1px solid #1e293b}
+.topbar a:hover,.topbar a.active{border-color:var(--accent);color:#fff;background:rgba(16,185,129,.12)}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 18px 36px}
+.privacy-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(16,185,129,.14);border:1px solid rgba(16,185,129,.5);color:#6ee7b7;font-weight:800;font-size:12.5px;letter-spacing:.2px}
+.dot{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;flex:0 0 auto}
+h1{font-size:clamp(24px,3.6vw,35px);line-height:1.2;margin:12px 0 8px;color:#fff}
+.subtitle{color:var(--muted);margin:0 0 20px;max-width:860px;font-size:15px}
+.workspace{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,1fr);gap:18px;align-items:start}
+@media (max-width:860px){.workspace{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:0 12px 32px rgba(0,0,0,.32)}
+.card-cta{background:linear-gradient(155deg,#042f2e 0%,#0f172a 68%);border:2px solid rgba(16,185,129,.55)}
+.card-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.card-title{font-size:15.5px;font-weight:800;color:#fff;margin:0}
+textarea{width:100%;background:var(--code-bg);color:#e2e8f0;border:1px solid var(--border-hi);border-radius:12px;padding:13px 14px;font-family:Consolas,ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;resize:vertical;outline:none}
+textarea:focus{border-color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--accent);color:#022c22;font-weight:800;padding:10px 15px;border-radius:10px;text-decoration:none;border:none;cursor:pointer;font-size:13.5px;transition:transform .08s ease,opacity .15s ease}
+.btn:hover{opacity:.92}
+.btn:active{transform:translateY(1px)}
+.btn-sky{background:var(--sky);color:#082f49}
+.btn-ghost{background:rgba(255,255,255,.04);color:#e5e7eb;border:1px solid var(--border-hi)}
+.btn-ghost:hover{border-color:var(--sky);color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:12.5px;color:#cbd5e1}
+.opts label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+.opts input{accent-color:var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.stat-pill{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:5px 10px;font-size:12px;color:#cbd5e1}
+.stat-pill strong{color:var(--accent-hi)}
+.stat-pill.warn strong{color:var(--amber)}
+.tabs-wrap{margin-top:20px}
+.tabs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.tab-btn{background:var(--surface-2);color:#cbd5e1;border:1px solid var(--border-hi);border-radius:10px;padding:8px 13px;font-size:12.8px;font-weight:700;cursor:pointer;transition:all .12s ease}
+.tab-btn:hover{border-color:var(--sky);color:#fff}
+.tab-btn.active{background:var(--accent);color:#022c22;border-color:var(--accent)}
+.output-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.output-meta{font-size:13px;color:var(--muted)}
+.output-meta strong{color:#fff}
+.cta-pill{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(16,185,129,.18);border:1px solid rgba(16,185,129,.45);color:#6ee7b7;font-size:11.5px;font-weight:800;margin-bottom:8px}
+.cta-list{margin:10px 0 14px;padding-left:18px;font-size:13.2px;color:#d1fae5}
+.cta-list li{margin-bottom:5px}
+.price-mini{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 14px}
+.price-box{background:rgba(2,6,23,.55);border:1px solid rgba(16,185,129,.3);border-radius:10px;padding:8px 10px;font-size:12px}
+.price-box strong{display:block;color:#34d399;font-size:13.5px}
+.disc-mini{font-size:11.8px;color:#9ca3af;margin-top:10px;line-height:1.5}
+.grid-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}
+.link-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:15px;text-decoration:none;color:var(--text);display:block;transition:border-color .15s ease}
+.link-card:hover{border-color:var(--accent)}
+.link-card strong{display:block;color:var(--accent-hi);font-size:14.5px;margin-bottom:4px}
+.link-card span{font-size:12.8px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;background:var(--surface);border-radius:12px;overflow:hidden}
+th,td{border:1px solid var(--border);padding:9px 12px;text-align:left}
+th{background:var(--surface-2);color:#fff}
+td{color:#cbd5e1}
+code{font-family:Consolas,ui-monospace,monospace;font-size:12.5px;background:rgba(15,23,42,.8);padding:1px 5px;border-radius:5px;color:#7dd3fc}
+h2{font-size:20px;margin:28px 0 10px;color:#fff}
+.toast{position:fixed;right:18px;bottom:74px;background:#052e16;color:#a7f3d0;border:1px solid #10b981;padding:10px 15px;border-radius:10px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s ease;z-index:90}
+.toast.show{opacity:1}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(9,13,22,.96);border-top:1px solid var(--border);padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;z-index:50;font-size:13.5px}
+footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Webshare Developer Tools Navigation">
+  <a href="./">Webshare Hub &amp; Calculator</a>
+  <a class="active" href="./proxy-format-converter-tool.html">Bulk Proxy Converter Tool</a>
+  <a href="./free-10-proxies-no-credit-card.html">10 Free Proxies (No Card)</a>
+  <a href="./crawl4ai-ai-agents-selenium-puppeteer-free-proxies-2026.html">6-Stack Code Generator</a>
+  <a href="./python-playwright-scrapy-proxy-rotation.html">Python / Playwright / Scrapy</a>
+  <a href="https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter" target="_blank" rel="noopener">Official Webshare MCP Starter</a>
+  <a href="https://colab.research.google.com/github/TitanGuard132/free-proxy-rotator-python-playwright/blob/main/notebooks/webshare_free_proxy_rotator_colab.ipynb" target="_blank" rel="noopener">1-Click Colab Lab</a>
+  <a href="./fa.html">راهنمای فارسی</a>
+</nav>
+
+<main class="wrap">
+  <div class="privacy-badge" role="status">
+    <span class="dot" aria-hidden="true"></span>
+    100% Local Browser Processing — Zero Network Requests — Your Credentials Never Leave Your Device
+  </div>
+  <h1>Free Bulk Proxy Format Converter (2026)</h1>
+  <p class="subtitle">
+    Instantly convert <code>ip:port:user:pass</code>, <code>user:pass@ip:port</code>, <code>http://</code>, <code>socks5://</code>, or <code>ip:port</code> lists into <strong>HTTP URLs</strong>, <strong>SOCKS5 URLs</strong>, <strong>Playwright JSON</strong>, <strong>Python requests/HTTPX</strong>, <strong>cURL</strong>, <strong>Scrapy/Crawl4AI</strong>, and <strong>.env variables</strong> — with safe URL encoding for special characters. Bookmark this page: it runs 100% offline with <code>CSP connect-src 'none'</code>.
+  </p>
+
+  <section class="workspace" aria-label="Bulk Proxy Input and Free Proxies Sidebar">
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">1. Paste Bulk Proxies (One Per Line — Auto-Detects Mixed Formats)</h2>
+        <span style="font-size:12px;color:var(--muted)">Supports <code># comments</code> &amp; special chars</span>
+      </div>
+      <textarea id="proxyInput" rows="10" spellcheck="false" placeholder="Paste your proxy list here (one per line), e.g.:
+198.23.239.134:6540:ws_user:MyP@ss:word#2026
+ws_user:MyP@ss!99@45.127.248.127:5128
+http://ws_user:secret%21@104.239.105.125:6655
+socks5://ws_user:pass123@p.webshare.io:80
+192.46.201.98:8080"></textarea>
+
+      <div class="controls">
+        <button id="btnSample" class="btn btn-sky" type="button">Load Sample Webshare Lines</button>
+        <button id="btnConvert" class="btn" type="button">Convert Now</button>
+        <button id="btnClear" class="btn btn-ghost" type="button">Clear</button>
+      </div>
+
+      <div class="opts">
+        <label><input id="optEncode" type="checkbox" checked> URL-encode special chars in URLs (<code>@</code>, <code>:</code>, <code>#</code>, <code>!</code>)</label>
+        <label><input id="optDedup" type="checkbox" checked> Remove exact duplicates</label>
+      </div>
+
+      <div class="stats" aria-live="polite">
+        <span class="stat-pill">Parsed: <strong id="statValid">0</strong></span>
+        <span class="stat-pill warn">Skipped/Invalid: <strong id="statInvalid">0</strong></span>
+        <span class="stat-pill">Auth Proxies: <strong id="statAuth">0</strong></span>
+        <span class="stat-pill">Duplicates Removed: <strong id="statDup">0</strong></span>
+      </div>
+    </div>
+
+    <aside class="card card-cta" aria-label="Claim 10 Free Webshare Proxies">
+      <span class="cta-pill">TRANSPARENT WIN-WIN • $0 EXTRA COST</span>
+      <h2 class="card-title" style="font-size:17px;color:#6ee7b7;margin-bottom:6px">Need 10 FREE Working Proxies to Test?</h2>
+      <p style="font-size:13.5px;color:#ecfdf5;margin:0 0 10px">
+        Claim <strong>10 permanent high-speed proxies + 1 GB/mo with zero credit card</strong> on Webshare — export directly in <code>ip:port:user:pass</code> or rotate on <code>p.webshare.io:80</code>.
+      </p>
+      <ul class="cta-list">
+        <li><strong>10 FREE Proxies Forever</strong> — zero credit card required</li>
+        <li><strong>HTTP + SOCKS5 + Free Chrome Extension</strong> included</li>
+        <li><strong>Official Remote MCP Server</strong> (<code>https://mcp.webshare.io/</code>)</li>
+      </ul>
+      <div class="price-mini">
+        <div class="price-box"><strong>$0 / forever</strong>10 Free Proxies + 1 GB</div>
+        <div class="price-box"><strong>$2.99 / mo</strong>100 Datacenter IPs</div>
+        <div class="price-box"><strong>$6.00 / mo</strong>20 Static US ISP IPs</div>
+        <div class="price-box"><strong>$3.50 -> $1.40/GB</strong>80M+ Residential</div>
+      </div>
+      <a class="btn" style="width:100%;padding:12px 16px;font-size:14px" href="https://www.webshare.io/?referral_code=dwphcnxprp56" target="_blank" rel="noopener noreferrer sponsored">
+        Claim 10 FREE Proxies (No Card) →
+      </a>
+      <p class="disc-mini">
+        <strong>Win-Win Disclosure (Code <code>dwphcnxprp56</code>):</strong> You get the exact same 10 FREE proxies &amp; up to 30% off annual plans at <strong>$0 extra cost</strong> while Webshare credits us for maintaining this free converter, MCP starter, and Colab lab. <em>Tip: pause ad-blockers briefly during signup so your free account activates smoothly.</em>
+      </p>
+    </aside>
+  </section>
+
+  <section class="card tabs-wrap" aria-label="Converted Proxy Outputs">
+    <div class="output-bar">
+      <div class="output-meta">
+        <strong>2. Instant Output Format</strong> — <span id="activeFormatDesc">Standard HTTP proxy URLs with encoded credentials</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <button id="btnCopy" class="btn" type="button">Copy Output</button>
+        <button id="btnDownload" class="btn btn-ghost" type="button">Download .txt</button>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Proxy output formats">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="http" type="button">1. HTTP URLs</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="socks5" type="button">2. SOCKS5 URLs</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="playwright" type="button">3. Playwright JSON</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="python" type="button">4. Python requests / HTTPX</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="curl" type="button">5. cURL Commands</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="scrapy" type="button">6. Scrapy / Crawl4AI</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="env" type="button">7. .env Variables</button>
+    </div>
+
+    <textarea id="proxyOutput" rows="13" readonly spellcheck="false" placeholder="Converted proxies will appear here automatically..."></textarea>
+    <p id="invalidBox" style="display:none;margin:10px 0 0;font-size:12.5px;color:#fcd34d"></p>
+  </section>
+
+  <section>
+    <h2>Supported Input Formats (Mix &amp; Match in One Paste)</h2>
+    <table>
+      <thead>
+        <tr><th>Input Format</th><th>Example Line</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Webshare Default Export</strong></td><td><code>198.23.239.134:6540:user:p@ss:1</code></td><td>Safely preserves colons &amp; special chars inside passwords</td></tr>
+        <tr><td><strong>Auth-First Format</strong></td><td><code>user:p@ss!@45.127.248.127:5128</code></td><td>Handles <code>@</code> characters inside passwords via last-delimiter split</td></tr>
+        <tr><td><strong>HTTP / HTTPS URL</strong></td><td><code>http://user:pass@104.239.105.125:6655</code></td><td>Prevents double-encoding already percent-encoded credentials</td></tr>
+        <tr><td><strong>SOCKS5 URL</strong></td><td><code>socks5://user:pass@p.webshare.io:80</code></td><td>Converts cleanly to HTTP, SOCKS5, Playwright, Python &amp; Scrapy</td></tr>
+        <tr><td><strong>IP-Authorized (No Auth)</strong></td><td><code>192.46.201.98:8080</code></td><td>Outputs clean unauthenticated URLs &amp; objects without empty credentials</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Companion Open-Source Proxy &amp; AI Agent Developer Tools</h2>
+    <div class="grid-links">
+      <a class="link-card" href="./">
+        <strong>Interactive Proxy Savings Calculator →</strong>
+        <span>Compare Webshare ($0 / $2.99 / $6 / $1.40–$3.50/GB) vs. Bright Data, Oxylabs &amp; Decodo.</span>
+      </a>
+      <a class="link-card" href="./crawl4ai-ai-agents-selenium-puppeteer-free-proxies-2026.html">
+        <strong>6-Stack AI Agent &amp; Scraper Generator →</strong>
+        <span>Copy-paste authenticated proxy templates for Crawl4AI, Playwright, Puppeteer, Selenium &amp; HTTPX.</span>
+      </a>
+      <a class="link-card" href="https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter" target="_blank" rel="noopener">
+        <strong>Official Webshare Remote MCP Starter →</strong>
+        <span>Connect Claude Code, Cursor, Windsurf &amp; Cline to https://mcp.webshare.io/ (36 tools, zero local install).</span>
+      </a>
+      <a class="link-card" href="https://colab.research.google.com/github/TitanGuard132/free-proxy-rotator-python-playwright/blob/main/notebooks/webshare_free_proxy_rotator_colab.ipynb" target="_blank" rel="noopener">
+        <strong>1-Click Google Colab Rotation Lab →</strong>
+        <span>Test p.webshare.io:80 IP rotation &amp; latency right in your browser with Dry-Run Demo Mode.</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    Independent open-source developer utility — not affiliated with Webshare. Processing happens 100% inside your browser (enforced by <code>Content-Security-Policy: connect-src 'none'</code>); no proxy IPs, usernames, or passwords are ever transmitted or logged.
+  </footer>
+</main>
+
+<div class="sticky">
+  <span><strong>10 FREE Permanent Proxies</strong> (1 GB/mo, No Credit Card)</span>
+  <a class="btn" href="https://www.webshare.io/?referral_code=dwphcnxprp56" target="_blank" rel="noopener noreferrer sponsored">Claim 10 FREE Proxies →</a>
+  <a class="btn btn-ghost" href="https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter" target="_blank" rel="noopener">Webshare MCP Starter</a>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  const inputEl = document.getElementById('proxyInput');
+  const outputEl = document.getElementById('proxyOutput');
+  const optEncode = document.getElementById('optEncode');
+  const optDedup = document.getElementById('optDedup');
+  const statValid = document.getElementById('statValid');
+  const statInvalid = document.getElementById('statInvalid');
+  const statAuth = document.getElementById('statAuth');
+  const statDup = document.getElementById('statDup');
+  const invalidBox = document.getElementById('invalidBox');
+  const activeFormatDesc = document.getElementById('activeFormatDesc');
+  const btnDownload = document.getElementById('btnDownload');
+  const toastEl = document.getElementById('toast');
+
+  const SAMPLE_LINES = [
+    '# Sample Webshare export formats (replace with your free proxies from webshare.io)',
+    '198.23.239.134:6540:ws_demo_user:P@ss:word#2026',
+    'ws_demo_user:My!Secret@Pass@45.127.248.127:5128',
+    'http://ws_demo_user:cleanpass99@104.239.105.125:6655',
+    'socks5://ws_demo_user:rotator_key@p.webshare.io:80',
+    '192.46.201.98:8080'
+  ].join('\n');
+
+  const FORMAT_META = {
+    http:       { desc: 'HTTP URLs (http://user:pass@ip:port)', filename: 'proxies-http.txt', label: 'Download .txt', mime: 'text/plain' },
+    socks5:     { desc: 'SOCKS5 URLs (socks5://user:pass@ip:port)', filename: 'proxies-socks5.txt', label: 'Download .txt', mime: 'text/plain' },
+    playwright: { desc: 'Playwright JSON array ({ server, username, password })', filename: 'playwright-proxies.json', label: 'Download .json', mime: 'application/json' },
+    python:     { desc: 'Python requests & HTTPX ready-to-paste proxy list', filename: 'python-proxies.txt', label: 'Download .txt', mime: 'text/plain' },
+    curl:       { desc: 'cURL exit-IP verification commands (https://ipv4.webshare.io/)', filename: 'curl-proxies.txt', label: 'Download .txt', mime: 'text/plain' },
+    scrapy:     { desc: 'Scrapy middleware & Crawl4AI ProxyConfig list', filename: 'scrapy-crawl4ai-proxies.txt', label: 'Download .txt', mime: 'text/plain' },
+    env:        { desc: '.env environment variables (single + indexed pool)', filename: 'proxies-env.txt', label: 'Download .txt', mime: 'text/plain' }
+  };
+
+  let activeTab = 'http';
+  let lastParsed = [];
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+
+  function safeDecode(str) {
+    try {
+      return decodeURIComponent(str);
+    } catch (_) {
+      return str;
+    }
+  }
+
+  function encodeCred(str, shouldEncode) {
+    if (!shouldEncode) return str;
+    return encodeURIComponent(str);
+  }
+
+  function isValidPort(p) {
+    if (!/^\d{1,5}$/.test(p)) return false;
+    const n = Number(p);
+    return n >= 1 && n <= 65535;
+  }
+
+  function splitHostPort(hp) {
+    const trimmed = hp.trim().replace(/\/.*$/, '');
+    if (!trimmed) return null;
+    if (trimmed.startsWith('[')) {
+      const m = trimmed.match(/^(\[[^\]]+\]):(\d{1,5})$/);
+      if (!m || !isValidPort(m[2])) return null;
+      return { host: m[1], port: m[2] };
+    }
+    const idx = trimmed.lastIndexOf(':');
+    if (idx <= 0) return null;
+    const host = trimmed.slice(0, idx).trim();
+    const port = trimmed.slice(idx + 1).trim();
+    if (!host || /\s/.test(host) || !isValidPort(port)) return null;
+    return { host, port };
+  }
+
+  function parseLine(rawLine) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith('#') || line.startsWith('//')) return { ignore: true };
+
+    let work = line;
+    let detectedScheme = 'http';
+    const schemeMatch = work.match(/^([a-zA-Z][a-zA-Z0-9+.-]*):\/\/(.*)$/);
+    if (schemeMatch) {
+      detectedScheme = schemeMatch[1].toLowerCase();
+      work = schemeMatch[2].trim();
+    }
+
+    // Case 1: user:pass@host:port (use lastIndexOf('@') to allow '@' inside passwords)
+    const atIdx = work.lastIndexOf('@');
+    if (atIdx !== -1) {
+      const credPart = work.slice(0, atIdx);
+      const hpPart = work.slice(atIdx + 1);
+      const hp = splitHostPort(hpPart);
+      if (hp) {
+        const colonIdx = credPart.indexOf(':');
+        const user = colonIdx === -1 ? safeDecode(credPart) : safeDecode(credPart.slice(0, colonIdx));
+        const pass = colonIdx === -1 ? '' : safeDecode(credPart.slice(colonIdx + 1));
+        return { host: hp.host, port: hp.port, username: user, password: pass, scheme: detectedScheme };
+      }
+    }
+
+    // Case 2: host:port:user:pass (Webshare export format; preserves ':' in password)
+    if (!work.startsWith('[')) {
+      const parts = work.split(':');
+      if (parts.length >= 4 && isValidPort(parts[1]) && parts[0] && !/\s/.test(parts[0])) {
+        return {
+          host: parts[0].trim(),
+          port: parts[1].trim(),
+          username: safeDecode(parts[2]),
+          password: safeDecode(parts.slice(3).join(':')),
+          scheme: detectedScheme
+        };
+      }
+    }
+
+    // Case 3: host:port (unauthenticated)
+    const hpOnly = splitHostPort(work);
+    if (hpOnly) {
+      return { host: hpOnly.host, port: hpOnly.port, username: '', password: '', scheme: detectedScheme };
+    }
+
+    return { invalid: true, raw: line };
+  }
+
+  function formatProxyUrl(p, protocol, encode) {
+    const base = p.host + ':' + p.port;
+    if (p.username || p.password) {
+      const u = encodeCred(p.username, encode);
+      const pw = encodeCred(p.password, encode);
+      return protocol + '://' + u + ':' + pw + '@' + base;
+    }
+    return protocol + '://' + base;
+  }
+
+  function pyStr(s) {
+    return JSON.stringify(s);
+  }
+
+  function shDoubleQuote(s) {
+    return '"' + s.replace(/(["\\$`])/g, '\\$1') + '"';
+  }
+
+  function renderOutput(items, tab, encode) {
+    if (!items.length) return '';
+
+    if (tab === 'http') {
+      return items.map((p) => formatProxyUrl(p, 'http', encode)).join('\n');
+    }
+
+    if (tab === 'socks5') {
+      return items.map((p) => formatProxyUrl(p, 'socks5', encode)).join('\n');
+    }
+
+    if (tab === 'playwright') {
+      const arr = items.map((p) => {
+        const obj = { server: 'http://' + p.host + ':' + p.port };
+        if (p.username || p.password) {
+          obj.username = p.username;
+          obj.password = p.password;
+        }
+        return obj;
+      });
+      return JSON.stringify(arr, null, 2);
+    }
+
+    if (tab === 'python') {
+      const urls = items.map((p) => '    ' + pyStr(formatProxyUrl(p, 'http', encode)) + ',').join('\n');
+      return [
+        '# Ready for Python requests & HTTPX (generated locally — zero network calls)',
+        'import random',
+        'import requests',
+        '',
+        'PROXIES = [',
+        urls,
+        ']',
+        '',
+        'proxy = random.choice(PROXIES)',
+        'resp = requests.get("https://ipv4.webshare.io/", proxies={"http": proxy, "https": proxy}, timeout=15)',
+        'print("Exit IP:", resp.text.strip())',
+        '',
+        '# HTTPX async usage: httpx.AsyncClient(proxy=random.choice(PROXIES))'
+      ].join('\n');
+    }
+
+    if (tab === 'curl') {
+      return items.map((p) => {
+        const u = formatProxyUrl(p, 'http', encode);
+        return 'curl -s -x ' + shDoubleQuote(u) + ' https://ipv4.webshare.io/';
+      }).join('\n');
+    }
+
+    if (tab === 'scrapy') {
+      const urls = items.map((p) => '    ' + pyStr(formatProxyUrl(p, 'http', encode)) + ',').join('\n');
+      const c4a = items.map((p) => {
+        const creds = (p.username || p.password)
+          ? ', username=' + pyStr(p.username) + ', password=' + pyStr(p.password)
+          : '';
+        return '    ProxyConfig(server=' + pyStr('http://' + p.host + ':' + p.port) + creds + '),';
+      }).join('\n');
+      return [
+        '# --- Scrapy Rotating Proxy List (settings.py / middleware) ---',
+        'ROTATING_PROXY_LIST = [',
+        urls,
+        ']',
+        '',
+        '# --- Crawl4AI ProxyConfig Pool ---',
+        'from crawl4ai.async_configs import ProxyConfig',
+        '',
+        'CRAWL4AI_PROXIES = [',
+        c4a,
+        ']'
+      ].join('\n');
+    }
+
+    if (tab === 'env') {
+      const first = items[0];
+      const allUrls = items.map((p) => formatProxyUrl(p, 'http', encode));
+      const lines = [
+        '# Primary Proxy (First Parsed Line)',
+        'PROXY_SERVER=http://' + first.host + ':' + first.port,
+        'PROXY_USERNAME=' + first.username,
+        'PROXY_PASSWORD=' + first.password,
+        'PROXY_URL=' + allUrls[0],
+        '',
+        '# Full Pool (Comma-Separated + Indexed)',
+        'PROXY_POOL=' + allUrls.join(',')
+      ];
+      allUrls.forEach((u, idx) => {
+        lines.push('PROXY_' + (idx + 1) + '_URL=' + u);
+      });
+      return lines.join('\n');
+    }
+
+    return '';
+  }
+
+  function update() {
+    const rawLines = inputEl.value.split(/\r?\n/);
+    const seen = new Set();
+    const parsed = [];
+    const badLines = [];
+    let dupCount = 0;
+
+    for (let i = 0; i < rawLines.length; i++) {
+      const res = parseLine(rawLines[i]);
+      if (res.ignore) continue;
+      if (res.invalid) {
+        badLines.push('Line ' + (i + 1) + ': ' + res.raw);
+        continue;
+      }
+      const key = res.host + '|' + res.port + '|' + res.username + '|' + res.password;
+      if (optDedup.checked && seen.has(key)) {
+        dupCount++;
+        continue;
+      }
+      seen.add(key);
+      parsed.push(res);
+    }
+
+    lastParsed = parsed;
+    const authCount = parsed.filter((p) => p.username || p.password).length;
+
+    statValid.textContent = String(parsed.length);
+    statInvalid.textContent = String(badLines.length);
+    statAuth.textContent = String(authCount);
+    statDup.textContent = String(dupCount);
+
+    if (badLines.length) {
+      invalidBox.style.display = 'block';
+      invalidBox.textContent = 'Skipped ' + badLines.length + ' unrecognized line(s): ' + badLines.slice(0, 3).join(' | ') + (badLines.length > 3 ? ' ...' : '');
+    } else {
+      invalidBox.style.display = 'none';
+      invalidBox.textContent = '';
+    }
+
+    const meta = FORMAT_META[activeTab];
+    activeFormatDesc.textContent = meta.desc;
+    btnDownload.textContent = meta.label;
+    outputEl.value = renderOutput(parsed, activeTab, optEncode.checked);
+  }
+
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      activeTab = btn.dataset.tab;
+      update();
+    });
+  });
+
+  document.getElementById('btnSample').addEventListener('click', () => {
+    inputEl.value = SAMPLE_LINES;
+    update();
+    showToast('Loaded 5 sample Webshare formats!');
+  });
+
+  document.getElementById('btnConvert').addEventListener('click', () => {
+    update();
+    showToast('Converted ' + lastParsed.length + ' proxies locally!');
+  });
+
+  document.getElementById('btnClear').addEventListener('click', () => {
+    inputEl.value = '';
+    update();
+    inputEl.focus();
+  });
+
+  document.getElementById('btnCopy').addEventListener('click', async () => {
+    if (!outputEl.value) {
+      showToast('Paste proxies or load samples first.');
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(outputEl.value);
+      showToast('Copied ' + FORMAT_META[activeTab].desc + '!');
+    } catch (_) {
+      outputEl.select();
+      document.execCommand('copy');
+      showToast('Copied to clipboard!');
+    }
+  });
+
+  btnDownload.addEventListener('click', () => {
+    if (!outputEl.value) {
+      showToast('Nothing to download yet — paste proxies or load samples.');
+      return;
+    }
+    const meta = FORMAT_META[activeTab];
+    const blob = new Blob([outputEl.value + '\n'], { type: meta.mime + ';charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = meta.filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showToast('Downloaded ' + meta.filename);
+  });
+
+  inputEl.addEventListener('input', update);
+  optEncode.addEventListener('change', update);
+  optDedup.addEventListener('change', update);
+
+  update();
+})();
+</script>
+</body>
+</html>

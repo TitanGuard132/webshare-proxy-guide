@@ -39,6 +39,7 @@ Run it twice — each request exits from a fresh rotating IP over Webshare's `p.
 ## Official Developer Starters & Interactive Tools
 
 - **Interactive Proxy Savings Calculator (Webshare vs. Bright Data / Oxylabs / Decodo):** https://titanguard132.github.io/webshare-proxy-guide/
+- **NEW — 100% Client-Side Bulk Proxy Format Converter (HTTP / SOCKS5 / Playwright JSON / Python / cURL / Scrapy / .env):** https://titanguard132.github.io/webshare-proxy-guide/proxy-format-converter-tool.html
 - **NEW — Official Webshare MCP Starter Template (`https://mcp.webshare.io/` for Claude Code, Cursor, Windsurf & Cline):** https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter
 - **Open-Source Python, Playwright, Scrapy, Crawl4AI, LangChain & 1-Click Google Colab Rotator Kit:** https://github.com/TitanGuard132/free-proxy-rotator-python-playwright
 
